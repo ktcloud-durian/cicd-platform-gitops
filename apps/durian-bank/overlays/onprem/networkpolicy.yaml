@@ -22,6 +22,10 @@ spec:
   ingress:
     - from:
         - ipBlock: { cidr: 10.30.20.0/24 }
+        # 시연 접속 장비의 단일 출발지 주소
+        - ipBlock: { cidr: 10.30.0.201/32 }
+        # 시연 기간에만 허용: 시연 종료 후 다음 파드 대역 항목 삭제
+        - ipBlock: { cidr: 10.42.0.0/16 }
         - ipBlock: { cidr: 100.83.143.115/32 }
         - ipBlock: { cidr: 100.103.106.63/32 }
         - ipBlock: { cidr: 100.65.116.26/32 }
