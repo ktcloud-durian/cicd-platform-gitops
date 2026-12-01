@@ -9,4 +9,4 @@ resources:
 images:
   - name: app
     newName: ghcr.io/ktcloud-durian/ktcloud_durian
-    newTag: ac41d7f
+    newTag: 8f76dcf
